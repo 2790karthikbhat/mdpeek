@@ -15,6 +15,7 @@ Every command below is non-interactive and safe to re-run.
 | Platform | Command |
 | --- | --- |
 | macOS, Linux | `curl -fsSL https://raw.githubusercontent.com/2790karthikbhat/mdpeek/main/scripts/install.sh \| sh` |
+| macOS, Linux with Homebrew | `brew install 2790karthikbhat/tap/mdpeek` |
 | Windows (PowerShell) | `irm https://raw.githubusercontent.com/2790karthikbhat/mdpeek/main/scripts/install.ps1 \| iex` |
 | Any, with Rust ≥ 1.91 | `cargo install mdpeek` |
 | From source | `cargo install --git https://github.com/2790karthikbhat/mdpeek` |
@@ -30,7 +31,8 @@ release, check its SHA-256, and install it:
   Elsewhere, use `cargo install mdpeek`.
 
 Verify with `mdpeek --version`. If the shell can't find it, the install folder isn't on `PATH`;
-the script prints the line to add. Uninstall by deleting the binary (or `cargo uninstall mdpeek`).
+the script prints the line to add. Uninstall by deleting the binary (or `cargo uninstall mdpeek`,
+`brew uninstall mdpeek`).
 
 ## Using mdpeek from an agent
 
@@ -110,5 +112,5 @@ install scripts download from. Then, by hand:
 1. `cargo publish` (after `cargo publish --dry-run`).
 2. `scripts/update-packaging.sh X.Y.Z` regenerates `packaging/` from the release checksums.
    Commit it, copy `packaging/homebrew/mdpeek.rb` to `Formula/mdpeek.rb` in
-   `2790karthikbhat/homebrew-tap`, and copy `packaging/aur/PKGBUILD` and `.SRCINFO` into the
-   `mdpeek-bin` AUR repo and push.
+   `2790karthikbhat/homebrew-tap` and push. The AUR package (`packaging/aur/`) isn't published
+   yet; once it is, copy `PKGBUILD` and `.SRCINFO` into the `mdpeek-bin` AUR repo and push.

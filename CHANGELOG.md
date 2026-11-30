@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.1 (2026-11-30)
+
+- Install with Homebrew: `brew install 2790karthikbhat/tap/mdpeek`.
+- Now on crates.io: `cargo install mdpeek`.
+- No changes to the viewer.
+
 ## 0.1.0 (2026-11-21)
 
 - First release. Pager (ratatui + crossterm) and `--plain` stdout mode, sharing one pure layout.

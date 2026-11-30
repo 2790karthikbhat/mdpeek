@@ -26,6 +26,12 @@ Linux, macOS and Windows as a single binary with no dependencies.
 curl -fsSL https://raw.githubusercontent.com/2790karthikbhat/mdpeek/main/scripts/install.sh | sh
 ```
 
+**Homebrew** (macOS, Linux)
+
+```sh
+brew install 2790karthikbhat/tap/mdpeek
+```
+
 **Windows (PowerShell)**
 
 ```powershell

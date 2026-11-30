@@ -4,6 +4,7 @@
 
 Install on macOS/Linux: `curl -fsSL https://raw.githubusercontent.com/2790karthikbhat/mdpeek/main/scripts/install.sh | sh`
 Install on Windows (PowerShell): `irm https://raw.githubusercontent.com/2790karthikbhat/mdpeek/main/scripts/install.ps1 | iex`
+Install with Homebrew (macOS/Linux): `brew install 2790karthikbhat/tap/mdpeek`
 Install with Rust: `cargo install mdpeek`. Verify: `mdpeek --version`.
 Non-interactive use (agents, scripts, CI): `mdpeek --plain --color never FILE`.
 
