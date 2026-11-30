@@ -86,7 +86,8 @@ src/
   ui/            Pager: app.rs (pure state + keys), mod.rs (event loop, drawing)
 fixtures/        Sample Markdown used by tests; demo.md is the full tour
 tests/           insta snapshots of --plain output for each fixture
-scripts/         install.sh, install.ps1
+scripts/         install.sh, install.ps1, update-packaging.sh
+packaging/       Generated Homebrew formula and AUR PKGBUILD (see Releasing)
 ```
 
 ### Conventions
@@ -104,4 +105,10 @@ scripts/         install.sh, install.ps1
 
 Bump `version` in `Cargo.toml`, update `CHANGELOG.md`, commit, then push a `vX.Y.Z` tag.
 `.github/workflows/release.yml` builds the binaries and publishes the GitHub release that the
-install scripts download from. `cargo publish` is a separate, manual step.
+install scripts download from. Then, by hand:
+
+1. `cargo publish` (after `cargo publish --dry-run`).
+2. `scripts/update-packaging.sh X.Y.Z` regenerates `packaging/` from the release checksums.
+   Commit it, copy `packaging/homebrew/mdpeek.rb` to `Formula/mdpeek.rb` in
+   `2790karthikbhat/homebrew-tap`, and copy `packaging/aur/PKGBUILD` and `.SRCINFO` into the
+   `mdpeek-bin` AUR repo and push.

@@ -10,7 +10,7 @@ readme = "README.md"
 keywords = ["markdown", "terminal", "viewer", "pager", "tui"]
 categories = ["command-line-utilities", "text-processing"]
 rust-version = "1.91"
-exclude = [".github/", "scripts/", "AGENTS.md", "CLAUDE.md", "llms.txt", "HANDOFF.md", "PLAN.md", "research/", "notes/"]
+exclude = [".github/", "scripts/", "packaging/", "AGENTS.md", "CLAUDE.md", "llms.txt", "HANDOFF.md", "PLAN.md", "research/", "notes/"]
 
 [dependencies]
 anyhow = "1.0.104"
