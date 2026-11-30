@@ -6,23 +6,23 @@ class Mdpeek < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/2790karthikbhat/mdpeek/releases/download/v0.1.0/mdpeek-aarch64-apple-darwin.tar.gz"
-      sha256 "c14d3e8b8aa8e615ca0f8453a933a6dd95d08e1c61268eb1960aac99d565766b"
+      url "https://github.com/2790karthikbhat/mdpeek/releases/download/v0.1.1/mdpeek-aarch64-apple-darwin.tar.gz"
+      sha256 "2e7aea94626a881bd609b484ee7f4b138da0d70506987fe728d55f7475df6879"
     end
     on_intel do
-      url "https://github.com/2790karthikbhat/mdpeek/releases/download/v0.1.0/mdpeek-x86_64-apple-darwin.tar.gz"
-      sha256 "91dbb48938128b071c8cf8aeeabc972bcf11fe31648ab4b87fe98ad4ae839259"
+      url "https://github.com/2790karthikbhat/mdpeek/releases/download/v0.1.1/mdpeek-x86_64-apple-darwin.tar.gz"
+      sha256 "933c15bc6679133a2215f5f15e818aaecc43bb8f9380b89b97108c4b6ebc7478"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/2790karthikbhat/mdpeek/releases/download/v0.1.0/mdpeek-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "8457293e078c2835a6a8a8019d7448e2fae763eead04490cc763963d51b4fe24"
+      url "https://github.com/2790karthikbhat/mdpeek/releases/download/v0.1.1/mdpeek-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "09dfaaedcb8c5e9940ba028d20e5f5fc0396e19fed7ac8e6a7612e36da1b88da"
     end
     on_intel do
-      url "https://github.com/2790karthikbhat/mdpeek/releases/download/v0.1.0/mdpeek-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "9173dcb8627b48ad81a2877f3684856291901266e22466ce15e094cd864bf659"
+      url "https://github.com/2790karthikbhat/mdpeek/releases/download/v0.1.1/mdpeek-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "8c66d9a0888a0eb6f284ff2734afa8a2452614723ec52fef0aedbb3039550c71"
     end
   end
 
